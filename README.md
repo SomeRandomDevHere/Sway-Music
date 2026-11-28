@@ -62,3 +62,10 @@ Sway is built using a combination of web and native technologies to provide a cr
 - **Electron** — Windows desktop application.
 - **Capacitor** — Android application and native integration.
 - **FastAPI** — Backend and REST API.
+
+
+**Yes, I know Rust is powerful and increasingly popular. However, I have no plans to rewrite Sway in Rust.**
+The backend is already lightweight, and rewriting it in Rust would be unlikely to provide any significant real-world performance improvements, as most of its operations are network and I/O-bound rather than CPU-intensive.
+The desktop application is also already highly optimized for an Electron-based application.
+As a solo developer, I'd rather spend my time improving features, performance, stability and user experience than rewriting an already functional and optimized application in another language.
+**A faster programming language doesn't necessarily mean a faster application.**
