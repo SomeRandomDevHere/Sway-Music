@@ -43,3 +43,22 @@ The backend has been successfully tested on the following configuration:
 
 This is a tested configuration, not the minimum system requirements. Sway may also run on less powerful hardware.
 You don't need a powerful server to enjoy your music.
+
+## Tech Stack
+
+Sway is built using a combination of web and native technologies to provide a cross-platform music streaming experience.
+
+| Language | Usage |
+|---|---|
+| JavaScript | Application logic, music player, user interface and Windows application via Electron. |
+| HTML & CSS | Application structure, visual design, themes and animations. |
+| Java | Native Android features, background playback and notifications. |
+| Python | FastAPI backend, music search, user accounts, synchronization and exports. |
+| TypeScript | Capacitor configuration. |
+| PowerShell & Batch | Build automation, updates and deployment scripts. |
+
+### Main frameworks
+
+- **Electron** — Windows desktop application.
+- **Capacitor** — Android application and native integration.
+- **FastAPI** — Backend and REST API.
