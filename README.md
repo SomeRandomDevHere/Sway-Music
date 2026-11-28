@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> Sway is in the final stages of development.
+> The first public release is coming very soon!
+
+
 # Sway
 
 Sway is a free, self-hosted music streaming app powered by the YouTube Music library, available on Android and Windows.
